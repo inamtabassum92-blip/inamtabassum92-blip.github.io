@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تبسم آن لائن قرآن اکیڈمی</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f7faf8;color:#24352e;line-height:1.8}
+header{background:#075c43;color:white;text-align:center;padding:28px 15px}
+header h1{margin:0;font-size:27px}
+header p{margin:5px}
+nav{background:#064b38;padding:12px;text-align:center}
+nav a{color:white;text-decoration:none;margin:8px;font-size:14px}
+section{padding:35px 18px;text-align:center}
+.hero{background:#e1f3e9;padding:55px 18px}
+h2{color:#075c43}
+.btn{display:inline-block;background:#087b53;color:white;padding:11px 23px;border-radius:7px;text-decoration:none;margin:8px;border:0;cursor:pointer;font-size:16px}
+.card{background:white;margin:12px auto;padding:20px;border-radius:12px;max-width:550px;box-shadow:0 2px 12px #0001}
+input,select,textarea{width:100%;padding:12px;margin:8px 0;border:1px solid #ccc;border-radius:6px;font-size:16px}
+footer{background:#064b38;color:white;text-align:center;padding:22px}
+.english{direction:ltr}
+</style>
+</head>
+<body>
+
+<header>
+<h1>تبسم آن لائن قرآن اکیڈمی</h1>
+<p>Tabassum Online Quran Academy</p>
+<p>قرآن کریم کی تعلیم گھر بیٹھے حاصل کریں</p>
+</header>
+
+<nav>
+<a href="#home">ہوم</a>
+<a href="#courses">کورسز</a>
+<a href="#teacher">استاد</a>
+<a href="#admission">داخلہ</a>
+<a href="#contact">رابطہ</a>
+</nav>
+
+<section class="hero" id="home">
+<h2>قرآن کریم سیکھنے کا بہترین موقع</h2>
+<p>اپنے گھر بیٹھے آن لائن قرآن کریم کی تعلیم حاصل کریں۔</p>
+<p class="english">Learn Quran Online from the comfort of your home.</p>
+<a href="#admission" class="btn">داخلہ حاصل کریں</a>
+</section>
+
+<section id="courses">
+<h2>ہمارے کورسز</h2>
+<div class="card">
+<h3>ناظرہ قرآن کریم</h3>
+<p>درست تلفظ کے ساتھ قرآن کریم پڑھنے کی تعلیم۔</p>
+</div>
+<div class="card">
+<h3>قاعدہ</h3>
+<p>ابتدائی طلباء کے لیے قرآن پڑھنے کی بنیادی تعلیم۔</p>
+</div>
+<div class="card">
+<h3>تجوید کی بنیادی رہنمائی</h3>
+<p>قرآن کریم کی درست ادائیگی اور مخارج کی مشق۔</p>
+</div>
+</section>
+
+<section id="teacher">
+<h2>استاد کا تعارف</h2>
+<div class="card">
+<h3>قاری انعام اللہ</h3>
+<p>ایم اے اسلامیات</p>
+<p>ایم اے عربی</p>
+<p>تخصص فی الفقہ والافتاء</p>
+<p>قرآن کریم اور اسلامی علوم کی تعلیم کا جذبہ۔</p>
+</div>
+</section>
+
+<section id="admission">
+<h2>آن لائن داخلہ فارم</h2>
+<div class="card">
+<p>داخلے کے لیے اپنی معلومات درج کریں۔</p>
+<form onsubmit="sendAdmission(event)">
+<input id="name" placeholder="طالب علم کا نام" required>
+<input id="country" placeholder="ملک کا نام" required>
+<input id="age" type="number" placeholder="عمر" required>
+<input id="phone" type="tel" placeholder="واٹس ایپ نمبر" required>
+<select id="course" required>
+<option value="">کورس منتخب کریں</option>
+<option>ناظرہ قرآن</option>
+<option>قاعدہ</option>
+<option>تجوید کی بنیادی رہنمائی</option>
+</select>
+<textarea id="message" placeholder="مزید معلومات (اختیاری)"></textarea>
+<button class="btn" type="submit">داخلہ بھیجیں</button>
+</form>
+</div>
+</section>
+
+<section id="contact">
+<h2>رابطہ کریں</h2>
+<p>مزید معلومات اور داخلے کے لیے رابطہ کریں۔</p>
+<p>استاد: قاری انعام اللہ</p>
+<a class="btn" href="https://wa.me/923000000000">WhatsApp رابطہ</a>
+</section>
+
+<footer>
+<p>تبسم آن لائن قرآن اکیڈمی</p>
+<p>Tabassum Online Quran Academy</p>
+<p>© 2026 All Rights Reserved</p>
+</footer>
+
+<script>
+function sendAdmission(e){
+e.preventDefault();
+const number="923000000000";
+const msg="Online Admission Request\n"+
+"Name: "+document.getElementById("name").value+"\n"+
+"Country: "+document.getElementById("country").value+"\n"+
+"Age: "+document.getElementById("age").value+"\n"+
+"Student WhatsApp: "+document.getElementById("phone").value+"\n"+
+"Course: "+document.getElementById("course").value+"\n"+
+"Message: "+document.getElementById("message").value;
+window.open("https://wa.me/"+number+"?text="+encodeURIComponent(msg),"_blank");
+}
+</script>
+
+</body>
+</html>
