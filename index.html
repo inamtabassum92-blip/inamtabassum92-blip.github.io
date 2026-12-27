@@ -4,101 +4,174 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>تبسم آن لائن قرآن اکیڈمی</title>
+<meta name="description" content="Tabassum Online Quran Academy - Learn Quran online with Qari Inam Ullah.">
+<title>تبسم آن لائن قرآن اکیڈمی | Tabassum Online Quran Academy</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#f7faf8;color:#24352e;line-height:1.8}
-header{background:#075c43;color:white;text-align:center;padding:28px 15px}
-header h1{margin:0;font-size:27px}
-header p{margin:5px}
-nav{background:#064b38;padding:12px;text-align:center}
-nav a{color:white;text-decoration:none;margin:8px;font-size:14px}
-section{padding:35px 18px;text-align:center}
-.hero{background:#e1f3e9;padding:55px 18px}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,sans-serif;background:#f5faf7;color:#24352e;line-height:1.9}
+header{background:linear-gradient(135deg,#064b38,#087b53);color:white;text-align:center;padding:28px 15px}
+header h1{font-size:29px;margin:8px}
+header p{margin:4px}
+.lang{background:white;color:#075c43;border:0;padding:10px 20px;border-radius:8px;font-weight:bold;cursor:pointer}
+nav{background:#064b38;padding:13px;text-align:center;position:sticky;top:0;z-index:5}
+nav a{color:white;text-decoration:none;margin:7px;font-size:14px;display:inline-block}
+section{padding:40px 18px;text-align:center;scroll-margin-top:55px}
+.hero{background:linear-gradient(135deg,#e0f4e8,#f5faf7);padding:65px 18px}
 h2{color:#075c43}
-.btn{display:inline-block;background:#087b53;color:white;padding:11px 23px;border-radius:7px;text-decoration:none;margin:8px;border:0;cursor:pointer;font-size:16px}
-.card{background:white;margin:12px auto;padding:20px;border-radius:12px;max-width:550px;box-shadow:0 2px 12px #0001}
-input,select,textarea{width:100%;padding:12px;margin:8px 0;border:1px solid #ccc;border-radius:6px;font-size:16px}
-footer{background:#064b38;color:white;text-align:center;padding:22px}
+.btn{display:inline-block;background:#087b53;color:white;padding:11px 24px;border:0;border-radius:8px;text-decoration:none;margin:8px;cursor:pointer;font-size:16px}
+.card{background:white;margin:14px auto;padding:24px;border-radius:14px;max-width:600px;box-shadow:0 3px 14px #0001}
+.icon{font-size:35px}
+input,select,textarea{width:100%;padding:13px;margin:8px 0;border:1px solid #ccc;border-radius:7px;font-size:16px}
+footer{background:#064b38;color:white;text-align:center;padding:25px}
 .english{direction:ltr}
+.whatsapp{background:#168b50}
 </style>
 </head>
 <body>
 
 <header>
+<button class="lang" onclick="toggleLanguage()">English</button>
 <h1>تبسم آن لائن قرآن اکیڈمی</h1>
 <p>Tabassum Online Quran Academy</p>
-<p>قرآن کریم کی تعلیم گھر بیٹھے حاصل کریں</p>
+<p data-ur="قرآن کریم کی تعلیم گھر بیٹھے حاصل کریں"
+data-en="Learn the Holy Quran from the comfort of your home.">
+قرآن کریم کی تعلیم گھر بیٹھے حاصل کریں</p>
 </header>
 
 <nav>
-<a href="#home">ہوم</a>
-<a href="#courses">کورسز</a>
-<a href="#teacher">استاد</a>
-<a href="#admission">داخلہ</a>
-<a href="#contact">رابطہ</a>
+<a href="#home" data-ur="ہوم" data-en="Home">ہوم</a>
+<a href="#courses" data-ur="کورسز" data-en="Courses">کورسز</a>
+<a href="#teacher" data-ur="استاد" data-en="Teacher">استاد</a>
+<a href="#why" data-ur="خصوصیات" data-en="Why Us">خصوصیات</a>
+<a href="#admission" data-ur="داخلہ" data-en="Admission">داخلہ</a>
+<a href="#contact" data-ur="رابطہ" data-en="Contact">رابطہ</a>
 </nav>
 
 <section class="hero" id="home">
-<h2>قرآن کریم سیکھنے کا بہترین موقع</h2>
-<p>اپنے گھر بیٹھے آن لائن قرآن کریم کی تعلیم حاصل کریں۔</p>
-<p class="english">Learn Quran Online from the comfort of your home.</p>
-<a href="#admission" class="btn">داخلہ حاصل کریں</a>
+<h2 data-ur="قرآن کریم سیکھنے کا بہترین موقع"
+data-en="Learn the Holy Quran Online">
+قرآن کریم سیکھنے کا بہترین موقع</h2>
+<p data-ur="بچوں اور بڑوں کے لیے آن لائن قرآن کریم کی تعلیم۔"
+data-en="Online Quran classes for children and adults.">
+بچوں اور بڑوں کے لیے آن لائن قرآن کریم کی تعلیم۔
+</p>
+<a href="#admission" class="btn" data-ur="داخلہ حاصل کریں" data-en="Apply Now">داخلہ حاصل کریں</a>
+<a href="https://wa.me/923092011288" class="btn whatsapp">WhatsApp</a>
 </section>
 
 <section id="courses">
-<h2>ہمارے کورسز</h2>
+<h2 data-ur="ہمارے کورسز" data-en="Our Courses">ہمارے کورسز</h2>
+
 <div class="card">
-<h3>ناظرہ قرآن کریم</h3>
-<p>درست تلفظ کے ساتھ قرآن کریم پڑھنے کی تعلیم۔</p>
+<div class="icon">📖</div>
+<h3 data-ur="ناظرہ قرآن کریم" data-en="Quran Reading">ناظرہ قرآن کریم</h3>
+<p data-ur="درست تلفظ اور روانی کے ساتھ قرآن کریم پڑھنے کی تعلیم۔"
+data-en="Learn to read the Holy Quran with correct pronunciation and fluency.">
+درست تلفظ اور روانی کے ساتھ قرآن کریم پڑھنے کی تعلیم۔
+</p>
 </div>
+
 <div class="card">
-<h3>قاعدہ</h3>
-<p>ابتدائی طلباء کے لیے قرآن پڑھنے کی بنیادی تعلیم۔</p>
+<div class="icon">📚</div>
+<h3 data-ur="قاعدہ" data-en="Quran Qaida">قاعدہ</h3>
+<p data-ur="ابتدائی طلباء کے لیے حروف اور بنیادی قواعد کی تعلیم۔"
+data-en="Basic Arabic letters and reading skills for beginners.">
+ابتدائی طلباء کے لیے حروف اور بنیادی قواعد کی تعلیم۔
+</p>
 </div>
+
 <div class="card">
-<h3>تجوید کی بنیادی رہنمائی</h3>
-<p>قرآن کریم کی درست ادائیگی اور مخارج کی مشق۔</p>
+<div class="icon">🌙</div>
+<h3 data-ur="تجوید کی بنیادی تعلیم" data-en="Basic Tajweed">تجوید کی بنیادی تعلیم</h3>
+<p data-ur="مخارج اور تجوید کے بنیادی اصولوں کی مشق۔"
+data-en="Learn the basic rules of Tajweed and pronunciation.">
+مخارج اور تجوید کے بنیادی اصولوں کی مشق۔
+</p>
+</div>
+
+<div class="card">
+<div class="icon">📗</div>
+<h3 data-ur="اسلامی بنیادی تعلیمات" data-en="Basic Islamic Studies">اسلامی بنیادی تعلیمات</h3>
+<p data-ur="ضروری دینی معلومات اور بنیادی اسلامی تعلیمات۔"
+data-en="Essential Islamic knowledge and basic Islamic teachings.">
+ضروری دینی معلومات اور بنیادی اسلامی تعلیمات۔
+</p>
 </div>
 </section>
 
 <section id="teacher">
-<h2>استاد کا تعارف</h2>
+<h2 data-ur="استاد کا تعارف" data-en="About the Teacher">استاد کا تعارف</h2>
 <div class="card">
+<div class="icon">🎓</div>
 <h3>قاری انعام اللہ</h3>
-<p>ایم اے اسلامیات</p>
-<p>ایم اے عربی</p>
-<p>تخصص فی الفقہ والافتاء</p>
-<p>قرآن کریم اور اسلامی علوم کی تعلیم کا جذبہ۔</p>
+<h3>Qari Inam Ullah</h3>
+<p data-ur="ایم اے اسلامیات" data-en="MA Islamic Studies">ایم اے اسلامیات</p>
+<p data-ur="ایم اے عربی" data-en="MA Arabic">ایم اے عربی</p>
+<p data-ur="تخصص فی الفقہ والافتاء" data-en="Specialization in Fiqh-ul-Ifta">تخصص فی الفقہ والافتاء</p>
+<p data-ur="قرآن کریم اور اسلامی علوم کی تعلیم کا جذبہ۔"
+data-en="Dedicated to teaching the Holy Quran and Islamic Studies.">
+قرآن کریم اور اسلامی علوم کی تعلیم کا جذبہ۔
+</p>
+</div>
+</section>
+
+<section id="why">
+<h2 data-ur="ہماری خصوصیات" data-en="Why Choose Us">ہماری خصوصیات</h2>
+<div class="card">
+<p data-ur="✓ گھر بیٹھے آن لائن تعلیم" data-en="✓ Learn from home">✓ گھر بیٹھے آن لائن تعلیم</p>
+<p data-ur="✓ بچوں اور بڑوں کے لیے کلاسز" data-en="✓ Classes for children and adults">✓ بچوں اور بڑوں کے لیے کلاسز</p>
+<p data-ur="✓ انفرادی توجہ" data-en="✓ Individual attention">✓ انفرادی توجہ</p>
+<p data-ur="✓ آسان اور مرحلہ وار تدریس" data-en="✓ Simple step-by-step teaching">✓ آسان اور مرحلہ وار تدریس</p>
 </div>
 </section>
 
 <section id="admission">
-<h2>آن لائن داخلہ فارم</h2>
+<h2 data-ur="آن لائن داخلہ فارم" data-en="Online Admission Form">آن لائن داخلہ فارم</h2>
 <div class="card">
-<p>داخلے کے لیے اپنی معلومات درج کریں۔</p>
-<form onsubmit="sendAdmission(event)">
-<input id="name" placeholder="طالب علم کا نام" required>
-<input id="country" placeholder="ملک کا نام" required>
-<input id="age" type="number" placeholder="عمر" required>
-<input id="phone" type="tel" placeholder="واٹس ایپ نمبر" required>
+<p data-ur="داخلے کے لیے اپنی معلومات درج کریں۔"
+data-en="Please enter your details to apply for admission.">
+داخلے کے لیے اپنی معلومات درج کریں۔
+</p>
+<form id="admissionForm">
+<input id="name" required placeholder="طالب علم کا نام"
+data-ur-placeholder="طالب علم کا نام"
+data-en-placeholder="Student Name">
+<input id="country" required placeholder="ملک کا نام"
+data-ur-placeholder="ملک کا نام"
+data-en-placeholder="Country">
+<input id="age" type="number" min="3" required placeholder="عمر"
+data-ur-placeholder="عمر"
+data-en-placeholder="Age">
+<input id="phone" type="tel" required placeholder="واٹس ایپ نمبر"
+data-ur-placeholder="واٹس ایپ نمبر"
+data-en-placeholder="WhatsApp Number">
 <select id="course" required>
-<option value="">کورس منتخب کریں</option>
-<option>ناظرہ قرآن</option>
-<option>قاعدہ</option>
-<option>تجوید کی بنیادی رہنمائی</option>
+<option value="" data-ur="کورس منتخب کریں" data-en="Select a Course">کورس منتخب کریں</option>
+<option value="Nazra" data-ur="ناظرہ قرآن" data-en="Quran Reading">ناظرہ قرآن</option>
+<option value="Qaida" data-ur="قاعدہ" data-en="Qaida">قاعدہ</option>
+<option value="Tajweed" data-ur="تجوید" data-en="Tajweed">تجوید</option>
+<option value="Islamic Studies" data-ur="اسلامی تعلیمات" data-en="Islamic Studies">اسلامی تعلیمات</option>
 </select>
-<textarea id="message" placeholder="مزید معلومات (اختیاری)"></textarea>
-<button class="btn" type="submit">داخلہ بھیجیں</button>
+<textarea id="message" placeholder="مزید معلومات (اختیاری)"
+data-ur-placeholder="مزید معلومات (اختیاری)"
+data-en-placeholder="Additional Information (Optional)"></textarea>
+<button class="btn" type="submit" data-ur="داخلہ بھیجیں" data-en="Send Admission Request">داخلہ بھیجیں</button>
 </form>
 </div>
 </section>
 
 <section id="contact">
-<h2>رابطہ کریں</h2>
-<p>مزید معلومات اور داخلے کے لیے رابطہ کریں۔</p>
-<p>استاد: قاری انعام اللہ</p>
-<a class="btn" href="https://wa.me/923000000000">WhatsApp رابطہ</a>
+<h2 data-ur="رابطہ کریں" data-en="Contact Us">رابطہ کریں</h2>
+<p data-ur="مزید معلومات اور داخلے کے لیے رابطہ کریں۔"
+data-en="Contact us for information and admission.">
+مزید معلومات اور داخلے کے لیے رابطہ کریں۔
+</p>
+<p>قاری انعام اللہ | Qari Inam Ullah</p>
+<a class="btn whatsapp" href="https://wa.me/923092011288"
+data-ur="واٹس ایپ پر رابطہ کریں" data-en="Contact on WhatsApp">
+واٹس ایپ پر رابطہ کریں
+</a>
 </section>
 
 <footer>
@@ -108,18 +181,42 @@ footer{background:#064b38;color:white;text-align:center;padding:22px}
 </footer>
 
 <script>
-function sendAdmission(e){
-e.preventDefault();
-const number="923000000000";
-const msg="Online Admission Request\n"+
-"Name: "+document.getElementById("name").value+"\n"+
-"Country: "+document.getElementById("country").value+"\n"+
-"Age: "+document.getElementById("age").value+"\n"+
-"Student WhatsApp: "+document.getElementById("phone").value+"\n"+
-"Course: "+document.getElementById("course").value+"\n"+
-"Message: "+document.getElementById("message").value;
-window.open("https://wa.me/"+number+"?text="+encodeURIComponent(msg),"_blank");
+let language="ur";
+
+function toggleLanguage(){
+ language=language==="ur"?"en":"ur";
+ document.documentElement.lang=language;
+ document.documentElement.dir=language==="ur"?"rtl":"ltr";
+ document.body.className=language==="en"?"english":"";
+
+ document.querySelectorAll("[data-ur][data-en]").forEach(el=>{
+   el.textContent=el.dataset[language];
+ });
+
+ document.querySelectorAll("[data-ur-placeholder]").forEach(el=>{
+   el.placeholder=el.dataset[language+"Placeholder"];
+ });
+
+ document.querySelector(".lang").textContent=
+ language==="ur"?"English":"اردو";
 }
+
+document.getElementById("admissionForm").addEventListener("submit",function(e){
+ e.preventDefault();
+
+ const number="923092011288";
+
+ const msg=
+ "New Admission Request\n"+
+ "Name: "+document.getElementById("name").value+"\n"+
+ "Country: "+document.getElementById("country").value+"\n"+
+ "Age: "+document.getElementById("age").value+"\n"+
+ "WhatsApp: "+document.getElementById("phone").value+"\n"+
+ "Course: "+document.getElementById("course").value+"\n"+
+ "Message: "+document.getElementById("message").value;
+
+ window.open("https://wa.me/"+number+"?text="+encodeURIComponent(msg),"_blank");
+});
 </script>
 
 </body>
